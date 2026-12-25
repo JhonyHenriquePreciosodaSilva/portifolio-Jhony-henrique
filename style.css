@@ -1,16 +1,21 @@
-        *{
+   
+      
+    *{
   margin:0;
   padding:0;
   box-sizing: border-box;
 
-  @import url('https://fonts.googleapis.com/css2?family=Domine:wght@400..700&display=swap');
-  
-  
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Domine:wght@400..700&display=swap');
-
+ 
 }
+@import url('https://fonts.googleapis.com/css2?family=Domine:wght@400..700&display=swap');
+  
+  
+  @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Domine:wght@400..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
 
 :root{
+  --font-numeros:  "Lato", sans-serif;
   --font-titulos: "Bebas Neue", sans-serif;
   --font-principal: "Domine", serif;
   --fundo-principal: #f5f5f5;
@@ -33,7 +38,7 @@ body{
 
   font-family: Verdana, Geneva, Tahoma, sans-serif;
   line-height: 1.5em;
-  background-color: var(--fundo-principal) ;
+  background-color: var(--destaque) ;
   color: var(--texto);
 }
 
@@ -68,6 +73,10 @@ nav#menu a:hover{
   background-color: var(--destaque-inverso);
   color: var(--destaque);
 }
+p{
+  padding: 10px;
+}
+
 /* fim do Menu/header */
 
 /* ---------------------------------------------*/
@@ -78,9 +87,11 @@ nav#menu a:hover{
 
 main{
   display: grid;
-  grid-template-columns: auto 90vw auto;
-  gap: 20px;
-  margin-top: 20px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+  padding: 0 5px;
+
 
 }
 
@@ -88,17 +99,19 @@ main{
 
 section#ficha{
   /*Parágrafo sectionficha
-  /*shorthand font =  ordem font-style, foont-weight,font-size e font-family   */
-  
-  font: normal normal 1.3em var( --font-titulos);
-  text-indent: 20px;
-  text-align: left;
-  line-height: 1.6;
+  /*shorthand font =  font-style, foont-weight,font-size e font-family   */
+ 
+  font: normal 540 1.3em var( --font-titulos);
+  text-indent: 7px;
+  text-align:left;
+  line-height: 1.3;
   background-color: var(--fundo-card);
-  padding: 15px;
-  border-radius: 8px;
+  padding: 11px;
+  border-radius: 12px;
   grid-column: 2;
+  text-shadow:1px 1px 4px rgba(0, 0, 0, 0.089);
 }
+
 
 section#ficha img.foto{
   width: 200px;
@@ -111,14 +124,17 @@ section#ficha img.foto{
   display: block;
   margin: auto;
   margin-bottom: 15px;
+
 }
+
 section#ficha h1{
   
   font-family: var(--font-principal);
   color: var(--destaque);
   margin: 15px 0;
-  font-size: 1.5em;
+  font-size: 1.8em;
   text-align:center ;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.363);
 }
 div#social{
   display: flex;
@@ -145,9 +161,12 @@ article{
   border-radius: 8px;
 }
 article h2{
+ font: normal  800  1.6em var(--font-titulos);
  color: var(--destaque);
  margin-bottom: 10px;
+ 
 }
+
  .video-container{
   position: relative;
   width: 100%;
@@ -247,9 +266,23 @@ div.curso a {
   
 }
 #formação-container .periodo{
-  font-size: 0.8em ;
-  font-weight: bold;
+  font: normal 800 1.3em var(--font-numeros);
   color: var(--texto);
+  text-shadow: 1px 1px 2px#2222223d;
+  
+  
+}
+#formação-container .instituicao{
+  font: normal 800 1.3em var(--font-titulos);
+  color: var(--destaque-inverso);
+  text-shadow: 1px 1px 2px#2222221f;
+    
+}
+#formação-container .titulacao{
+  font: normal 800 1.2em var(--font-titulos);
+  color: var(--texto);
+  text-shadow: 1px 1px 2px#2222220e;
+
 }
 #projeto-container{
   display: flex;
@@ -267,6 +300,57 @@ div.curso a {
   transition: 0.5s;
 
 }
+#projeto-container .periodo{
+  
+   font: normal 800 1.3em var(--font-numeros);
+  color: var(--texto);
+  text-shadow: 1px 1px 2px#2222221f;
+
+  
+
+}
+#projeto-container .titulo{
+   font: normal 800 1.4em var(--font-titulos);
+  color: var(--destaque);
+  text-shadow: 1px 1px 2px#2222221f;
+  padding-bottom: 10px;
+
+}
+#projeto-container a{
+  text-decoration: none;
+  color: var(--texto);
+
+}
+#projeto-container a:hover{
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.342);
+  padding: 5px 5px;
+  border-radius: 5px;
+  background-color: var(--destaque-inverso);
+  color: #ffffff;
+
+}
+
+
+
+summary {
+    font: normal 700 1.3em var(--font-numeros);
+    display: inline-block;
+    background-color: var(--destaque);
+    color: white;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.233);
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    list-style: none;
+    transition: 0.3s;
+    box-shadow: 1px 5px 3px rgba(0, 0, 0, 0.171);
+}
+
+summary:hover {
+    background-color: var(--destaque-inverso);
+}
+
+
 #projeto-container .projeto:hover{
   border-color: var(--destaque);
   border-left-width:15px ;
@@ -286,7 +370,7 @@ div.curso a {
 @media screen and (min-width: 768px) {
 
   main{
- grid-template-columns: auto 300px 1fr auto ;
+ grid-template-columns: auto 320px 1fr auto ;
   }
   section#ficha{
     grid-column: 2/3;
