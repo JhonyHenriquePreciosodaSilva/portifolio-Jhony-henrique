@@ -101,16 +101,22 @@ section#ficha{
   /*Parágrafo sectionficha
   /*shorthand font =  font-style, foont-weight,font-size e font-family   */
  
-  font: normal 540 1.3em var( --font-titulos);
-  text-indent: 7px;
-  text-align:left;
-  line-height: 1.3;
+  font: normal  500 1.3em var( --font-titulos);
+  text-indent: 9px;
+  text-align: left;
+  line-height: 1.2;
   background-color: var(--fundo-card);
   padding: 11px;
   border-radius: 12px;
   grid-column: 2;
   text-shadow:1px 1px 4px rgba(0, 0, 0, 0.089);
+  background-color:var(--fundo-card) ;
+  
+  
+  
 }
+
+
 
 
 section#ficha img.foto{
@@ -159,6 +165,7 @@ article{
   padding: 20px;
   margin-bottom: 20px;
   border-radius: 8px;
+  box-shadow: 1px 7px 7px #22222233;
 }
 article h2{
  font: normal  800  1.6em var(--font-titulos);
@@ -189,8 +196,8 @@ video.container iframe{
   display: grid;
   grid-template-columns: 1fr ;
   gap: 30px;
-
-}
+  
+ }
  .info{
   display: flex;
   justify-content:space-between ;
@@ -218,13 +225,15 @@ div.container{
  }
 div.item{
   
-  box-shadow: 4px 3px 3px rgba(0, 0, 0, 0.322);
+  box-shadow: 4px 7px 3px rgba(0, 0, 0, 0.041);
   flex-basis: 150px;
   padding: 10px;
   background-color: var(--fundo-card);
   border-radius: 10px;
   transition-duration: 0.5s;
   margin: 5px;
+  
+
 }
 
 
@@ -244,6 +253,11 @@ div.curso a {
   color: var(--destaque);
   font-size: 1.1em;
 }
+#resumo{
+  
+  background-color: var(--texto);
+  
+}
 
 
 
@@ -251,13 +265,16 @@ div.curso a {
   display: flex;
   flex-direction: column ;
   gap: 20px;
+  
+ 
 }
 #formação-container .curso{
- background-color: var(--fundo-principal);
+ background-color: #c5c5c57e;
  border-radius:  8px ;
  border-left: 5px solid var(--destaque-inverso) ;
  padding-left: 10px;
-  transition:0.5s;
+ transition:0.5s;
+ box-shadow:1px 7px 4px rgba(0, 0, 0, 0.034) ;
 }
 #formação-container .curso:hover{
   border-left-width:15px ;
@@ -268,14 +285,14 @@ div.curso a {
 #formação-container .periodo{
   font: normal 800 1.3em var(--font-numeros);
   color: var(--texto);
-  text-shadow: 1px 1px 2px#2222223d;
+  text-shadow: 1px 1px 2px#22222218;
   
   
 }
 #formação-container .instituicao{
   font: normal 800 1.3em var(--font-titulos);
   color: var(--destaque-inverso);
-  text-shadow: 1px 1px 2px#2222221f;
+  text-shadow: 1px 1px 2px#2222220e;
     
 }
 #formação-container .titulacao{
@@ -288,6 +305,7 @@ div.curso a {
   display: flex;
   flex-direction: column-reverse;
   gap: 20px;
+   
 }
 #projeto-container .projeto{
    display: flex;
@@ -298,13 +316,15 @@ div.curso a {
   border-radius: 8px;
   border-left: 5px solid var(--destaque-inverso);
   transition: 0.5s;
+  background-color: #c5c5c57e;
+  box-shadow:1px 7px 4px rgba(0, 0, 0, 0.034) ;
 
 }
 #projeto-container .periodo{
   
    font: normal 800 1.3em var(--font-numeros);
   color: var(--texto);
-  text-shadow: 1px 1px 2px#2222221f;
+  text-shadow: 1px 1px 2px#0000000c;
 
   
 
@@ -312,7 +332,7 @@ div.curso a {
 #projeto-container .titulo{
    font: normal 800 1.4em var(--font-titulos);
   color: var(--destaque);
-  text-shadow: 1px 1px 2px#2222221f;
+  text-shadow: 1px 1px 2px#22222213;
   padding-bottom: 10px;
 
 }
