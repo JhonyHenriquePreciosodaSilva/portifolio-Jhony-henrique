@@ -76,7 +76,7 @@ p{
 }
 strong{
   color: var(--destaque);
-  text-shadow:2px 3px 5px rgba(0, 0, 0, 0.158);
+  text-shadow:2px 3px 5px rgba(0, 0, 0, 0.055);
   
 }
 
@@ -424,12 +424,12 @@ footer{
   
   background-color: var(--fundo-card);
   text-align: center;
-  font: normal bolder 1.3em var(--font-numeros);
+  font: normal bolder 20px var(--font-numeros);
 }
 footer a{
   text-decoration: none;
   color: var(--destaque);
-   font: normal bolder 1.1em var(--font-numeros);
+   font: normal bolder 20px var(--font-numeros);
  
 }
 footer a:hover{
