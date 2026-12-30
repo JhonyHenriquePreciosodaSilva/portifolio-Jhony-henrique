@@ -109,18 +109,51 @@ section#ficha{
 }
 
 
-div#resumo {
-    /*shorthand font =  font-style, foont-weight,font-size e font-family*/
-  font: normal 600 20px var(--font-texto) ;
-  line-height: 30px;
-  text-align:center;
-  background-color: var(--fundo-principal);
-  border-radius: 15px;
-  box-shadow: 3px 3px 9px rgba(0, 0, 0, 0.068);
-  overflow-wrap: break-word;
-  word-break: break-word;
-  
+
+#sobre {
+    max-width: 750px;
+    margin: auto;
+    padding: 20px;
+    line-height: 1.7;
+    text-align: left;
+    
 }
+
+.destaque{
+  background-color: var(--destaque);
+  border-radius: 6px;
+}
+#sobre li{
+   padding-left: 8px;
+   color: #222222;
+}
+#sobre ul{
+  color: #222222;
+   padding-left: 35px;
+    }
+
+#sobre h2 {
+    color: #087bea;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#sobre h3 {
+    color: #087bea;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+#sobre p {
+    font-size: 1.1em;
+    margin-bottom: 15px;
+}
+
+#sobre .destaque {
+    color: #087bea;
+    font-weight: bold;
+}
+
 
 section#ficha img.foto{
   width: 200px;
