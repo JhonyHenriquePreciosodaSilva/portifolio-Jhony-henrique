@@ -119,34 +119,45 @@ section#ficha{
     
 }
 
+
 .destaque{
   background-color: var(--destaque);
   border-radius: 6px;
+  box-shadow: 2px 3px 5px rgba(0, 0, 0, 0.377);
 }
 #sobre li{
+
+  font-size: 1.1em;
+  font-family: var(--font-texto);
    padding-left: 8px;
-   color: #222222;
+   color:white;
+   text-shadow: 2px 3px 4px rgba(0, 0, 0, 0.233);
+
 }
 #sobre ul{
-  color: #222222;
    padding-left: 35px;
+   text-shadow: 2px 3px 4px rgba(0, 0, 0, 0.233);
     }
 
 #sobre h2 {
-    color: #087bea;
+    font: normal bolder 1.5em var(--font-titulos);
+    color: var(--destaque);
     text-align: center;
-    margin-bottom: 20px;
+    margin-bottom: 14px;
+    text-shadow: 1px 3px 6px rgba(0, 0, 0, 0.103);
 }
 
 #sobre h3 {
-    color: #087bea;
-    margin-top: 25px;
-    margin-bottom: 10px;
+    font: normal bolder 1.5em var(--font-titulos);
+     text-shadow: 1px 3px 6px rgba(0, 0, 0, 0.103);
+    color: var(--destaque);
+    margin-top: 10px;
+    margin-bottom: 5px;
 }
 
 #sobre p {
     font-size: 1.1em;
-    margin-bottom: 15px;
+    margin-bottom: 4px;
 }
 
 #sobre .destaque {
@@ -340,16 +351,21 @@ div.curso a {
 }
 
 #projeto-container{
-  display: flex;
-  flex-direction: column-reverse;
-  gap: 20px;
+ 
+
+    display: flex;
+   flex-direction: column-reverse;
+   gap: 20px;
    
 }
 #projeto-container p{
- font: normal 600 18px var(--font-texto);
- text-align: left;
- text-indent: 15px;
- line-height: 32px;
+  
+    margin: auto;
+    padding: 20px;
+    line-height: 1.9;
+    text-align: left;
+ font: normal  18px var(--font-texto);
+ text-indent: 1.4em;
  background-color: var(--fundo-card);
  border-radius: 12px;
  margin: 20px;
@@ -401,7 +417,7 @@ div.curso a {
 #projeto-container a{
   text-decoration: none;
   color: var(--texto);
-  font: normal  bolder 1.1em var(--font-titulos);
+  font: normal  bolder  var(--font-titulos);
   color:var(--destaque) ;
  
 
