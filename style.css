@@ -13,7 +13,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
 
 :root{
-   --font-texto: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   --font-texto:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
    --font-titulos: "Montserrat", sans-serif;
    --font-numeros: "Roboto Mono", monospace;  
    --fundo-principal:#afafaf8a;
@@ -22,6 +22,7 @@
    --destaque:#0077ff  ;
    --destaque-inverso:#66bbff  ;
    --fundo-card: #ffffff ;
+ 
    
 }
 body.escuro{
@@ -71,14 +72,7 @@ nav#menu a:hover{
   background-color: var(--destaque-inverso);
   color: var(--destaque);
 }
-p{
-  padding: 10px 10px;
-}
-strong{
-  color: var(--destaque);
-  text-shadow:2px 3px 5px rgba(0, 0, 0, 0.055);
-  
-}
+
 
 /* fim do Menu/header */
 
@@ -98,7 +92,23 @@ main{
 
 }
 
-/* configuração da foto,paragráfo e links*/
+
+
+
+/*ajuste para todos os parágrafos e strongs*/
+p{
+  padding: 10px 10px;
+}
+strong{
+  color: var(--destaque);
+  text-shadow:2px 3px 5px rgba(0, 0, 0, 0.055);
+  
+}
+
+
+
+/*Início da sesction ficha */
+/*sessão toda da ficha */
 
 section#ficha{  
   
@@ -109,7 +119,7 @@ section#ficha{
 }
 
 
-
+/*Sobre parte geral*/
 #sobre {
     max-width: 750px;
     margin: auto;
@@ -119,12 +129,13 @@ section#ficha{
     
 }
 
-
+/* Destaque = html,css etc.*/
 .destaque{
   background-color: var(--destaque);
   border-radius: 6px;
   box-shadow: 2px 3px 5px rgba(0, 0, 0, 0.377);
 }
+/* listas conteúdo*/
 #sobre li{
 
   font-size: 1.1em;
@@ -134,6 +145,7 @@ section#ficha{
    text-shadow: 2px 3px 4px rgba(0, 0, 0, 0.233);
 
 }
+/* lista parte de fora  */
 #sobre ul{
    padding-left: 35px;
    text-shadow: 2px 3px 4px rgba(0, 0, 0, 0.233);
@@ -156,8 +168,8 @@ section#ficha{
 }
 
 #sobre p {
-    font-size: 1.1em;
     margin-bottom: 4px;
+    font: normal normal  1.4em var(--font-texto);
 }
 
 #sobre .destaque {
@@ -165,7 +177,7 @@ section#ficha{
     font-weight: bold;
 }
 
-
+/* referente a foto da section ficha */
 section#ficha img.foto{
   width: 200px;
   aspect-ratio: 1/1;
@@ -179,7 +191,7 @@ section#ficha img.foto{
   margin-bottom: 15px;
 
 }
-
+/*Referente ao nome Jhony Henrique*/
 section#ficha h1{
   
   font-family: var(--font-titulos);
@@ -189,6 +201,7 @@ section#ficha h1{
   text-align:center ;
   text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.301);
 }
+/* Referente aos links de linkdin e github*/
 div#social{
   display: flex;
   justify-content: center;
@@ -204,9 +217,17 @@ div#social a {
 div#social a:hover{
   color: var(--destaque-inverso);
 }
+/*Término da section ficha */
+
+
+
+
+
+/*Início da section detalhes (vídeo de apresentação */
 section#detalhes{
  grid-column: 2;
 }
+/*Configurações gerais do article */
 article{
   background-color:var(--fundo-card) ;
   padding: 20px;
@@ -214,6 +235,7 @@ article{
   border-radius: 8px;
   box-shadow: 1px 7px 7px #22222233;
 }
+
 article h2{
  font: normal  800  1.6em var(--font-titulos);
  color: var(--destaque);
@@ -236,30 +258,25 @@ video.container iframe{
  height: 100% ;
  border-radius: 8px ;
 }
-/*término da configuração da foto,paragráfo e links*/
+/*término da section detalhes (vídeo de apresentação */
+
+
+
+
+
 
 /*início das skills*/
+
+
 #skill-container{
   display: grid;
   grid-template-columns: 1fr ;
   gap: 30px;
   
  }
- .info{
-  display: flex;
-  justify-content:space-between ;
-  align-items: center;
-}
-.nome{
-  font-weight: bold;
-  color: var(--texto);
-}
-.resumo{
- padding: 10px;
-  font-weight: bold;
-  color: var(--destaque);
-}
-/*Início das divs*/
+ 
+
+/*Parte do fundo das Skills*/
 div.container{
  
   background-color: var(--destaque) ;
@@ -268,8 +285,10 @@ div.container{
   display: flex;
   flex-flow: row wrap;
   justify-content: space-evenly;
+  
    
  }
+ /*Referente a borda das skills*/
 div.item{
   
   box-shadow: 4px 7px 3px rgba(0, 0, 0, 0.041);
@@ -294,7 +313,11 @@ div.container a :hover{
 }
 /*fim das skills*/
 
+
+
+
 /*formações*/
+
 div.curso a {
   text-decoration: none;
   color: var(--destaque);
@@ -303,10 +326,7 @@ div.curso a {
 #resumo{
   
   background-color: var(--texto);
-  
 }
-
-
 
 #formação-container{
   display: flex;
@@ -349,126 +369,59 @@ div.curso a {
   text-shadow: 1px 1px 2px#2222220e;
 
 }
+/*fim das formações*/
 
-#projeto-container{
+
+
+
+
+
+#skill-container{
+  display: grid;
+  grid-template-columns: 1fr ;
+  gap: 30px;
+  
+ }
  
 
-    display: flex;
-   flex-direction: column-reverse;
-   gap: 20px;
+/*Parte do fundo dos projetos*/
+div.container{
+ 
+  background-color: var(--destaque) ;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-evenly;
+  
+   
+ }
+ /*Referente a borda dos projetos*/
+div.item2{
+  
+  box-shadow: 4px 7px 3px rgba(0, 0, 0, 0.041);
+  flex-basis: 150px;
+  padding: 10px;
+  background-color: var(--fundo-card);
+  border-radius: 10px;
+  transition-duration: 0.5s;
+  margin: 5px;
+  
+
+}
+
+
+div.container a{
+  border-radius: 10px;
+}
+
+div.container a :hover{
+  background-color: var(--destaque-inverso);
    
 }
-#projeto-container p{
-  
-    margin: auto;
-    padding: 20px;
-    line-height: 1.9;
-    text-align: left;
- font: normal  18px var(--font-texto);
- text-indent: 1.4em;
- background-color: var(--fundo-card);
- border-radius: 12px;
- margin: 20px;
- text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.041);
-
- }
-
- 
- div#explicacao{
-  padding: 12px 10px;
-  border-radius: 12px;
-  background-color:var(--fundo-card);
-  margin: 15px;
-  width: auto;
- }
-
-#projeto-container .projeto{
-  display: flex;
-  flex-direction: column;
-  gap: 15px;
-  background-color: var(--fundo-principal) ;
-  padding: 10px;
-  border-radius: 8px;
-  border-left: 5px solid var(--destaque-inverso);
-  transition: 0.5s;
-  background-color: #afafaf8a;
-  box-shadow:1px 7px 4px rgba(0, 0, 0, 0.034) ;
-
-}
-#projeto-container .periodo{
-
-  margin-top: 10px;
-   font: normal bolder 1.5em var(--font-numeros);
-   color: var(--texto);
-   text-shadow: 1px 1px 2px#0000000c;
-
-  
-
-}
-#projeto-container .titulo{
-   margin-top: 10px;
-   font: normal 800 1.4em var(--font-titulos);
-  color: var(--texto);
-  text-shadow: 1px 1px 2px#00000013;
-  padding-bottom: 10px;
- 
-
-}
-#projeto-container a{
-  text-decoration: none;
-  color: var(--texto);
-  font: normal  bolder  var(--font-titulos);
-  color:var(--destaque) ;
- 
-
-
-}
-#projeto-container a:hover{
-  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.342);
-  padding: 5px 5px;
-  border-radius: 5px;
-  background-color: var(--destaque-inverso);
-  color: #ffffff;
-
-}
 
 
 
-summary {
- 
-  padding: 10px;
-   margin: 15px 0px 15px 0px;
-   font: normal 800 1.2em var(--font-numeros);
-   display: inline-block;
-   background-color: var(--destaque);
-   color: white;
-   text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.233);
-   border-radius: 7px;
-   cursor: pointer;
-   list-style: none;
-   transition: 0.3s;
-   box-shadow: 1px 5px 3px rgba(0, 0, 0, 0.171);
-}
-
-summary:hover {
-    background-color: var(--destaque-inverso);
-}
-
-
-
-#projeto-container .projeto:hover{
-  border-color: var(--destaque);
-  border-left-width:15px ;
-  cursor:pointer;
-
-}
-#projeto-container .foto{
-  width: 100%;
-  aspect-ratio: 16/9;
-  object-fit: cover;
-  overflow: hidden;
-  border-radius: 8px;
-}
 footer{
   
   background-color: var(--fundo-card);
@@ -485,6 +438,13 @@ footer a:hover{
   color: var(--destaque-inverso);
 }
 
+summary{
+  text-align: center;
+  border-radius: 5px;
+  width: 100px;
+  margin: 20px 20px 20px 20px;
+  background-color: var(--destaque);
+}
  
 
 @media screen and (min-width: 768px) {
@@ -520,5 +480,7 @@ footer a:hover{
   }
   
 }
+
+
 
 
